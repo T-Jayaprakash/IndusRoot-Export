@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://indusroots.com/sitemap.xml
+Sitemap: https://indusrootsexports.com/sitemap.xml

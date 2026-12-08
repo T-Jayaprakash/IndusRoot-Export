@@ -24,7 +24,7 @@ Old pages from the first version (blog, services, quote, etc.) are permanently r
 
 ## How things work
 
-- **Enquiry form** (`script.js`): validates the form, then opens WhatsApp (+91 88701 00614) or the visitor's email app (exports@indusroots.com) with the enquiry pre-filled. No backend is needed. To change the number or email, edit `WHATSAPP_NUMBER` / `EMAIL` at the top of `script.js` and the links in the HTML.
+- **Enquiry form** (`script.js`): validates the form, then opens WhatsApp (+91 88701 00614) or the visitor's email app (indusrootsexports@gmail.com) with the enquiry pre-filled. No backend is needed. To change the number or email, edit `WHATSAPP_NUMBER` / `EMAIL` at the top of `script.js` and the links in the HTML.
 - **Language selector**: uses Google Translate. The Google script loads only after a visitor picks a language other than English. Brand names are marked `translate="no"`.
 - **Images**: `assets/img/*.webp`, each with a `-800.webp` copy for phones. `assets/img/og-image.jpg` is the link-preview image for WhatsApp, LinkedIn and Facebook.
 - **Colour theme**: navy (blue) brand theme, set in `theme.js`. Colours are CSS variables at the top of `style.css`.
@@ -51,6 +51,6 @@ Replace the stock product photos with the client's own factory and product photo
 ## To confirm with the client
 
 - Product specifications and sizes on `products.html` (EC, pH, block and slab sizes, expansion, chip sizes)
-- Whether `exports@indusroots.com` is live, and which number should receive WhatsApp enquiries
-- Domain (`indusroots.com` is used in canonical URLs, `sitemap.xml` and `robots.txt`)
+- Whether `indusrootsexports@gmail.com` is live, and which number should receive WhatsApp enquiries
+- Domain (`indusrootsexports.com` is used in canonical URLs, `sitemap.xml` and `robots.txt`)
 - Social media profile links, if any (none are shown yet)
