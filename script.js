@@ -3,7 +3,7 @@
   "use strict";
 
   var WHATSAPP_NUMBER = "918870100614";
-  var EMAIL = "indusrootsexports@gmail.com";
+  var EMAIL = "info@indusrootsexports.com";
 
   document.documentElement.classList.add("js");
 
